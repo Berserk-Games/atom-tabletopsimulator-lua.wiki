@@ -23,4 +23,4 @@ In future, to update your version simply run Github Desktop and hit Fetch origin
 
 # Development Installation
 
-If you would like to be even more cutting-edge you can install a fork of the main repo that is being worked on.  Follow the instructions above, but instead of cloning the master version of the plug-in clone the fork you want.  Note that while the Pre-Release version is likely to be stable (though not guaranteed!), Development versions are quite likely to be unstable. You have been warned!
+If you would like to be even more cutting-edge, or if you would like to develop your own improvements to the plugin, then you can install a fork of the main repo that is being worked on.  Follow the instructions above, but instead of cloning the master version of the plug-in clone the fork you want.  Note that while the Pre-Release version is likely to be stable (though not guaranteed!), Development versions are quite likely to be unstable. You have been warned!
