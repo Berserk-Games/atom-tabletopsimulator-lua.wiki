@@ -16,6 +16,8 @@ The package knows the Tabletop Simulator API, as well as the API for all the Lua
 
 ![Example of createButton verbose expansion](https://i.imgur.com/NaKFlzb.png)
 
+It also includes snippets for creating function wrapped coroutines: write the first line of your function then pick the second or third snippet suggestion.
+
 ***
 
 ### Code Map
