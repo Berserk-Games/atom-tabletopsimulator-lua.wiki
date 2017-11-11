@@ -15,6 +15,7 @@ Save all open scripts and send them to Tabletop Simulator, as well as restore th
 
 ## Go To Function ```ctrl-g```
 `tabletopsimulator-lua:gotoFunction`
+
 Displays all functions in the current script and in scripts #included by it.  Typing a function name will filter the view, and hitting ```enter``` will open the relevant file and set the cursor at the start of the function.
 If you type a number then it will jump to that line number instead (this command replaces the normal Go To Line shortcut).  You may type a ```+``` or ```-``` before a number to jump that many lines relative to your current row.  
 
@@ -22,28 +23,35 @@ If you are using the experimental #include feature then and use this command whi
 
 ## Jump To Cursor Function ```ctrl-shift-g```
 `tabletopsimulator-lua:jumpToFunction`
+
 Jump the cursor to the start of the function whose name the cursor currently resides in, if one exists.  Otherwise it will open the ```Go To Function``` dialog with the cursor text automatically entered.
 
 ## Jump To Last Error ```ctrl-e```
 `tabletopsimulator-lua:gotoLastError`
+
 Jump the cursor to the file and row of the last error reported by Tabletop Simulator.
 
 ## Display Current Function Name ```ctrl-i```
 `tabletopsimulator-lua:displayCurrentFunction`
+
 Flash a notification popup displaying the name of the current function and its location (as well as any parent functions).  Useful if you would like this information but don't want to turn the status bar function display on.
 
 ## Select Current Function ```ctrl-shift-alt-<```
 `tabletopsimulator-lua:selectFunction`
+
 Selects the function the cursor currently resides in.  Repeating will select the parent function, if present.
 
 ## Block Expand Selection ```ctrl-shift-<```
 `tabletopsimulator-lua:expandSelection`
+
 When used with no selection will select the control block of code currently around the cursor.  Repeating will expand the selection to the current block's parent.
 
 ## Block Retract Selection ```ctrl-shift->```
 `tabletopsimulator-lua:retractSelection`
+
 The negative operation of ```Block Expand Selection```.
 
 ## Toggle Selection Cursor Position ```ctrl-shift-?```
 `tabletopsimulator-lua:toggleSelectionCursor`
+
 If the cursor is at the start of the current selection then move it to the end of the current selection (while still maintaining the selection), otherwise move it to the start of the selection.
