@@ -9,5 +9,5 @@ An overview of this package can be found at [Berserk Games' website](http://bers
 * [[Installation Instructions|installation]]
 * [[Getting Started Tutorial|tutorial]]
 * [[Features|features]]
-* [[Package Commands|commands]]
-* [[Package Settings|settings]]
+* [[Commands|commands]]
+* [[Settings|settings]]
