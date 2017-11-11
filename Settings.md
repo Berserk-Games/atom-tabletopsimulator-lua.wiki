@@ -1,4 +1,4 @@
-## Loading / Saving
+# Loading / Saving
 
 ### Communication with Tabletop Simulator
 
@@ -36,7 +36,7 @@ Sometimes the linter may attempt to lint a file before Atom has finished process
 
 ***
 
-## Autocomplete
+# Autocomplete
 
 ### Only autocomplete API suggestions
 
@@ -70,7 +70,7 @@ When autocompleting the getObjectFromGUID API call additional snippets will be s
 
 ***
 
-## Editor
+# Editor
 
 ### Report error message in pop-up
 
