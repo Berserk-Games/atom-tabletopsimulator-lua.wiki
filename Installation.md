@@ -16,10 +16,10 @@ Updates to the Atom package build up over time before being pushed out with a ve
 1. Install GitHub Desktop <https://desktop.github.com/>
 1. Install node.js <https://nodejs.org/en/download/>
 1. On the [GitHub page for the project](https://github.com/Knils/atom-tabletopsimulator-lua) hit Clone->Open In Desktop
-1. In GitHub Desktop go to Repository->Open command prompt (ignore warnings about no Git if you get them)
+1. In GitHub Desktop go to ```Repository->Open command prompt``` (ignore warnings about no Git if you get them)
 1. Type ```apm link```
 1. Type ```apm install```
-1. You should be done!  Fire up Tabletop Simulator and Atom and see if you can Get Lua Scripts
+1. You should be done!  Fire up Tabletop Simulator and Atom and see if you can ```Get Lua Scripts```
 
 In future, to update your version simply run Github Desktop and hit Fetch origin / Pull.  On the GitHub project page you can hit the ```Watch``` button at the top right to be notified when the repository is updated.
 
