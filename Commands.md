@@ -2,6 +2,8 @@
 
 These commands are accessible via Atom's ```Packages->Tabletop Simulator``` menu, or via the right-click ```Tabletop Simulator``` context menu.  You may assign keyboard shortcuts to them in your ```keymap.cson``` file (use the command name listed under the command title).
 
+***
+
 ### Get Objects ```ctrl-shift-l```
 `tabletopsimulator-lua:getObjects`
 
