@@ -41,3 +41,5 @@ Enabling the linter will give you real-time warning and error messages as you ty
 ### Include Keyword (experimental)
 
 The [[#include|include]] command allows you to insert other .ttslua files into your program when it is sent to TTS, allowing for more modular and reusable code.
+
+***
