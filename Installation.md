@@ -1,4 +1,4 @@
-## Basic Installation
+### Basic Installation
 
 The simplest way to install the plugin is to use Atom's in-built package manager.  In Atom's ```Settings```, click on the ```Install``` panel, and then type "tabletop" into the search box and hit enter; the top hit should be the tabletopsimulator-lua package: install it.
 
@@ -8,7 +8,7 @@ This will give you the newest official release of the package, and Atom will the
 
 ***
 
-## Pre-Release Installation
+### Pre-Release Installation
 
 Updates to the Atom package build up over time before being pushed out with a version update when Tabletop Simulator itself is updated.  If you would like to receive updates as soon as they are merged into the Git repository then you can clone it to your computer and then update it at any time by pulling:
 
@@ -25,7 +25,7 @@ In future, to update your version simply run Github Desktop and hit Fetch origin
 
 ***
 
-## Development Installation
+### Development Installation
 
 If you would like to be even more cutting-edge, or if you would like to develop your own improvements to the plugin, then you can install a fork of the main repo that is being worked on.  Follow the instructions above, but instead of cloning the master version of the plug-in clone the fork you want.  Note that while the Pre-Release version is likely to be stable (though not guaranteed!), Development versions are quite likely to be unstable. You have been warned!
 
