@@ -1,0 +1,54 @@
+## Loading / Saving
+
+### Communication with Tabletop Simulator
+
+This setting details how Atom communicates with Tabletop Simulator.  When scripts are sent from TTS to Atom they are held in a folder on the hard disk.  By default Atom then opens these files in a tab each.  This setting can be changed so that only the Global script is automatically opened, or no scripts are opened automatically at all; they can all still be opened by clicking on them in the project view.  An additional option available here is to disable communication with Tabletop Simulator entirely.
+
+***
+
+### Convert between unicode characters and \\u{xxxx} escape sequences when loading/saving
+
+Scripts held in Tabletop Simulator saves cannot have extended unicode characters.  When this option is enabled Atom will convert any such characters into an escape sequence which Tabletop Simulator is happy with when sending to it, and will convert them back into unicode characters when fetching them from TTS into Atom.
+
+***
+
+### Experimental: Ignore files from outwith the TTS folder
+
+By default Atom will close all open files when you initiate a Save And Play; if you enable this option then it will only do so for Tabletop Simulator script files, leaving any other open files alone.
+
+***
+
+### Experimental: Insert other files specified in source code
+
+If enabled then you may use the [[#include|include] command to insert one script into another when it is sent to Tabletop Simulator.
+
+***
+
+### Experimental: Base path for files you wish to #include
+
+This option sets the folder used as the base path when the above option is searching for files.
+
+***
+
+### Delay Linter When Loading
+
+Sometimes the linter may attempt to lint a file before Atom has finished processing its grammar, resulting in false-positive warnings (generally on comment lines).  Setting a delay here of (of say 2000 or 3000 milliseconds) can fix this issue.
+
+***
+
+## Autocomplete
+
+### Only autocomplete API suggestions
+
+This option defaults to on, which means that when Atom is suggesting autocompletions it does so only with its knowledge of the Tabletop Simulator (and relevant Lua) API.  If you disable this setting then it will also look at your code, allowing it to suggest your own variable and function names.
+
+***
+
+### Function Parameters
+
+When the autocomplete inserts function snippets it may insert the parameters for the functions in a variety of ways; this option dictates which way is used.
+
+***
+
+## Style
+
