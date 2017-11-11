@@ -72,3 +72,5 @@ The negative operation of ```Block Expand Selection```.
 `tabletopsimulator-lua:toggleSelectionCursor`
 
 If the cursor is at the start of the current selection then move it to the end of the current selection (while still maintaining the selection), otherwise move it to the start of the selection.
+
+***
