@@ -4,7 +4,7 @@ The primary function of the package: it connects Atom to Tabletop Simulator, all
 
 ***
 
-### Lua Grammar/Syntax Highlighting
+### Lua Grammar / Syntax Highlighting
 
 The package integrates with Atom's grammar system so its syntax highlighting will colour your code as per your Atom theme, and other plugins which operate on code grammar should work seamlessly too.
 
