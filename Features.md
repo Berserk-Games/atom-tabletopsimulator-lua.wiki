@@ -1,6 +1,6 @@
 ### Connected to Tabletop Simulator
 
-The package connects Atom to Tabletop Simulator; the two communicate to each other so you can edit your code in Atom and sent it to TTS, and then TTS can send feedback (such as error messages) back to Atom.  If you select an object in TTS and select the menu option to edit its code, that code will be sent to Atom.
+The package connects Atom to Tabletop Simulator; the two communicate to each other so you can edit your code in Atom and send it to TTS, and then TTS can send feedback (such as error messages) back to Atom.  If you select an object in TTS and select the menu option to edit its code, that code will be sent to Atom.
 
 ***
 
