@@ -52,3 +52,41 @@ When the autocomplete inserts function snippets it may insert the parameters for
 
 ## Style
 
+### Parameter TYPE & NAME Format
+
+This option dictates how the autocomplete function parameters are inserted if the ```Function Parameter``` option is set to ```TYPE & NAME```.  It defaults to ```type_name```; a programmer who preferred camelCase might switch it to ```typeName```.
+
+***
+
+### Coroutine Postfix
+
+This option sets the postfix used when automatically generating a coroutine name; it is appended to the name of the parent function.  By default it is ```_routine```; for camelCase you should change it to ```Routine```.
+
+***
+
+### GUID Postfix
+
+When autocompleting the getObjectFromGUID API call additional snippets will be suggested where the autocomplete attempts to guess the name of the variable holding the GUID by looking at the variable being assigned to.  By default this postfix is ```_GUID```; this means that if you type ```deck_of_cards = getObjectFromGUID(``` then the autocomplete will guess ```deck_of_cards = getObjectFromGUID(deck_of_cards_GUID)```.
+
+***
+
+## Editor
+
+### Report error message in pop-up
+
+This option sets how Atom behaves when a run-time error occurs inside Tabletop Simulator.  By default it will flash a notification pop-up fora few seconds, detailing the error and providing a button which will jump the cursor to the offending file/line.  You can disable the pop-up or make it stay visible until dismissed.
+
+***
+
+### Show function name in status bar
+
+When enabled the name of the function the cursor is inside will be displayed in the status bar (along with any parent functions).  Clicking on the function in the status bar will jump the cursor to its beginning, while shift-clicking will select the function in the editor.
+
+***
+
+### Show ```function``` prefix during `Go To Function`
+
+As it describes itself.  Disabling this option means the functions will be listed without the word ```function``` before them.
+
+***
+
