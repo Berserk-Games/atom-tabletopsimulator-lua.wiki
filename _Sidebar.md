@@ -1,1 +1,1 @@
-![](https://steamuserimages-a.akamaihd.net/ugc/612790734223660683/0B2B553F939C51C84FB0C53FE90C4B5BC884BD9F/?interpolation=lanczos-none&output-format=jpeg&output-quality=95&fit=inside|268:268&composite-to%3D%2A%2C%2A%7C268%3A268&background-color=black)
+![](https://upload.wikimedia.org/wikipedia/en/3/39/Tabletop_Simulator_logo.png)
