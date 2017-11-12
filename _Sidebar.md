@@ -1,1 +1,1 @@
-![](https://upload.wikimedia.org/wikipedia/en/3/39/Tabletop_Simulator_logo.png)
+[![](https://upload.wikimedia.org/wikipedia/en/3/39/Tabletop_Simulator_logo.png)](http://berserk-games.com/)
