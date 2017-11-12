@@ -15,7 +15,7 @@ Updates to the Atom package build up over time before being pushed out with a ve
 1. Uninstall any version of this package you have installed in Atom (Settings->Packages->Click Uninstall)
 1. Install GitHub Desktop <https://desktop.github.com/>
 1. Install node.js <https://nodejs.org/en/download/>
-1. On the [GitHub page for the project](https://github.com/Knils/atom-tabletopsimulator-lua) hit Clone->Open In Desktop
+1. On the [GitHub page for the project](https://github.com/Knils/atom-tabletopsimulator-lua) hit ```Clone->Open In Desktop```
 1. In GitHub Desktop go to ```Repository->Open command prompt``` (ignore warnings about no Git if you get them)
 1. Type ```apm link```
 1. Type ```apm install```
