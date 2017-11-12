@@ -20,7 +20,7 @@ By default Atom will close all open files when you initiate a Save And Play; if 
 
 ### Experimental: Insert other files specified in source code
 
-If enabled then you may use the [[#include|include]] command to insert one script into another when it is sent to Tabletop Simulator.
+If enabled then you may use the [[#include|#include]] command to insert one script into another when it is sent to Tabletop Simulator.
 
 ***
 
