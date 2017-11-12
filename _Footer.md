@@ -1,0 +1,1 @@
+[Forums](http://www.berserk-games.com/forums/forumdisplay.php?28-Scripting) | [Knowledgebase](berserk-games.com/knowledgebase/)
