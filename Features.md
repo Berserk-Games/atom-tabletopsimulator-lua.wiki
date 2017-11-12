@@ -38,6 +38,8 @@ The package provides some commands for more easily selecting blocks of code; cod
 The package conforms to Atom's linter provider API; to enable linting simply install one of Atom's linter packages (```linter``` by [steelbrain](https://github.com/steelbrain) has been tested, though any should work).  
 Enabling the linter will give you real-time warning and error messages as you type your code, giving you much more responsive feedback than if you had to run it through TTS before discovering simple mistakes.
 
+You may manually suppress any Linter warning for a given line by adding ```--``` to the end of that line (though this is not recommended; better to just fix your formatting!)
+
 ***
 
 ### Include Keyword (experimental)
