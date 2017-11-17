@@ -22,7 +22,7 @@ Save all open scripts and send them to Tabletop Simulator, as well as restore th
 Displays all functions in the current script and in scripts #included by it.  Typing a function name will filter the view, and hitting ```enter``` will open the relevant file and set the cursor at the start of the function.
 If you type a number then it will jump to that line number instead (this command replaces the normal Go To Line shortcut).  You may type a ```+``` or ```-``` before a number to jump that many lines relative to your current row.  
 
-If you are using the experimental #include feature then and use this command while inside a file which #includes other files it will work out which file/line it would be in and go there instead (i.e. if Tabletop Simulator has told you an error occurred on row X you can type X to go to the correct row, even if it's in an #included file).
+If you are using the experimental #include feature and use this command while inside a file which #includes other files it will work out which file/line it would be in and go there instead (i.e. if Tabletop Simulator has told you an error occurred on row X you can type X to go to the correct row, even if it's in an #included file).
 
 ***
 
