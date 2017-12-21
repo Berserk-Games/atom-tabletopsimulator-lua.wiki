@@ -13,6 +13,12 @@ Downloads all existing scripts in a loaded Tabletop Simulator game. When you act
 `tabletopsimulator-lua:saveAndPlay`
 
 Save all open scripts and send them to Tabletop Simulator, as well as restore the state of the game to that which was stored on the last ```Get Lua Scripts```.  By default this will close all open scripts, though this behaviour can be changed in the package settings.
+***
+
+### Open Save File
+`tabletopsimulator-lua:openSaveFile`
+
+Opens the TTS save file for the active game, allowing you to manually edit it.  Warning!  Only do this if you know exactly what you are doing; making a backup of the file before overwriting it would be a good idea.
 
 ***
 
@@ -72,5 +78,19 @@ The negative operation of ```Block Expand Selection```.
 `tabletopsimulator-lua:toggleSelectionCursor`
 
 If the cursor is at the start of the current selection then move it to the end of the current selection (while still maintaining the selection), otherwise move it to the start of the selection.
+
+***
+
+### Execute Selected Lua ```ctrl-shift-@```
+`tabletopsimulator-lua;executeSelectedLua`
+
+Send the code currently selected in Atom to TTS for it to run.  Note that this does not affect the save file in any way; it only affects the current runtime.  If you do this within an object editor then the code will run under that object, otherwise it will run globally.  If you tell it to return a value (i.e. if the last statement in the block is a return statement) then it will be sent back to Atom and displayed to you there (and logged to console).
+
+***
+
+### Generate GUID Code...
+`tabletopsimulator-lua:generateGUIDFunction`
+
+This will open a dialog in which you may select object types; hitting one of the `Generate` buttons will then insert a block of code with the GUIDs pulled from your game for those types.  Formatting of the code can be controlled in the `Style` area of the package settings.  Coupling this with the `Highlight GUID Objects` setting is recommended for maximum ease of variable naming, though you will need to run TTS in windowed mode if you don't have two monitors.
 
 ***
