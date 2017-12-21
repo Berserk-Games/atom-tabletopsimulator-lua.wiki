@@ -82,7 +82,7 @@ If the cursor is at the start of the current selection then move it to the end o
 ***
 
 ### Execute Selected Lua ```ctrl-shift-@```
-`tabletopsimulator-lua;executeSelectedLua`
+`tabletopsimulator-lua:executeSelectedLua`
 
 Send the code currently selected in Atom to TTS for it to run.  Note that this does not affect the save file in any way; it only affects the current runtime.  If you do this within an object editor then the code will run under that object, otherwise it will run globally.  If you tell it to return a value (i.e. if the last statement in the block is a return statement) then it will be sent back to Atom and displayed to you there (and logged to console).
 
