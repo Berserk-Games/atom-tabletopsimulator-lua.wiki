@@ -10,6 +10,8 @@ This setting details how Atom communicates with Tabletop Simulator.  When script
 
 Scripts held in Tabletop Simulator saves cannot have extended unicode characters.  When this option is enabled Atom will convert any such characters into an escape sequence which Tabletop Simulator is happy with when sending to it, and will convert them back into unicode characters when fetching them from TTS into Atom.
 
+- As of v10.2 Tabletop Simulator fully supports utf-8, so this setting will no longer convert them into \\u escape sequences.  However, it will still convert those sequences to utf-8 when you load a script in Atom.
+
 ***
 
 ### Experimental: Ignore files from outwith the TTS folder
@@ -70,11 +72,25 @@ When autocompleting the getObjectFromGUID API call additional snippets will be s
 
 ***
 
+### Generate GUID Code
+
+When using the `Generate GUID Code` command, the variable name in the code will be formatted by this setting.  Supports four fields: `Name`, `Nickname`, `Description`, `Tooltip`; insert them using `(Field)`, or `(field)` for lowercase / `(FIELD)` for uppercase. i.e. `(Name)` will insert the Name field as-is, `(nickname)` will convert the Nickname field to lowercase, `(TOOLTIP)` will convert the Tooltip field to uppercase.
+`(Field:#)` will truncate the entry after `#` characters.  `(Field?xxx:yyy)` will check if the field has any text; if it does it will insert `xxx`, otherwise it will insert `yyy`.
+You can use square brackets to perform text replacements on the resulting variable name: `[from:to]`.  e.g. `[die_:d]` will replace every instance of `die_` with `d`, meaning instead of getting `die_6_A` you will get `d6_A`.
+
+***
+
 # Editor
 
-### Report error message in pop-up
+### Report TTS message in pop-up
 
-This option sets how Atom behaves when a run-time error occurs inside Tabletop Simulator.  By default it will flash a notification pop-up fora few seconds, detailing the error and providing a button which will jump the cursor to the offending file/line.  You can disable the pop-up or make it stay visible until dismissed.
+This option sets how Atom behaves when it receives a message from TTS; either a a run-time error message or a value being returned from a executing code.  By default it will flash a notification pop-up for a few seconds, but with this setting you can disable the pop-up or make it stay visible until dismissed.
+
+***
+
+### Highlight GUID object in TTS
+
+When enabled, any time your Atom cursor is near a GUID string the matching object in TTS will be highlighted.  If it's a visible object then a border will flash around it, and if it's an invisible zone then it will briefly appear as a white block.
 
 ***
 
