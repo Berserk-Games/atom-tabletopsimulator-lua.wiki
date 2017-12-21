@@ -27,6 +27,12 @@ This also allows for other commands provided by the package, such as the ```Goto
 
 ***
 
+### TTS Interaction
+
+The package interacts with TTS in real time, allowing you to send code to be executed immediately (without restarting the game with Save & Play).  It also scans the save file, allowing it to generate code for inserting GUIDs into your scripts, as well as highlight the matching object in TTS if your Atom cursor is near the GUID string.
+
+***
+
 ### Smart Selection
 
 The package provides some commands for more easily selecting blocks of code; code-aware selection based on indentation rather than row or column.
