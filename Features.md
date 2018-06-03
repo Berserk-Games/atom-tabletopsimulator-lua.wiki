@@ -48,7 +48,7 @@ You may manually suppress any Linter warning for a given line by adding ```--```
 
 ***
 
-### ```#include``` Keyword (experimental)
+### ```#include``` Keyword
 
 The [[#include|#include]] command allows you to insert other .ttslua files into your program when it is sent to TTS, allowing for more modular and reusable code.
 
